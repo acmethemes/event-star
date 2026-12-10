@@ -3,9 +3,9 @@
 Contributors: acmethemes
 Tags: blog, e-commerce, entertainment, one-column, two-columns, three-columns, four-columns, left-sidebar, right-sidebar, custom-background, custom-colors, custom-logo, custom-menu, featured-images, footer-widgets, full-width-template ,post-formats, rtl-language-support, sticky-post, theme-options, threaded-comments, translation-ready, wide-blocks
 Requires at least: 6.6
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.0.0
+Stable tag: 4.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -58,7 +58,10 @@ Event Star bundles the following third-party resources:
 * audience.jpg https://pixabay.com/en/concert-crowd-audience-people-768722/ - License CC0 Public Domain, Uploaded: Nov. 16, 2013
 * default-image.jpg Self Created - License CC0 Public Domain
 
-== Change log ==
+== Changelog ==
+
+= 4.0.1 - Dec 09 2026 =
+* Updated: WordPress 7.2 compatibility
 
 = 4.0.0 - Jul 14 2026 =
 * Updated: WordPress 7.0 compatibility

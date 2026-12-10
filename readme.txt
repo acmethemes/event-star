@@ -54,8 +54,6 @@ Event Star bundles the following third-party resources:
 
 == Screenshots ==
 
-* https://pixabay.com/en/conference-public-speaking-2705706/ - License CC0 Public Domain
-* audience.jpg https://pixabay.com/en/concert-crowd-audience-people-768722/ - License CC0 Public Domain, Uploaded: Nov. 16, 2013
 * default-image.jpg Self Created - License CC0 Public Domain
 
 == Changelog ==
